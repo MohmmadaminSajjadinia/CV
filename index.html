@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohmmadamin Sajjadinia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">// MohmmadaminSajjadinia</div>
+  <ul class="nav-links">
+    <li><a href="#hero">about</a></li>
+    <li><a href="#skills">skills</a></li>
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#contact">contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hero" class="mobile-link">about</a>
+  <a href="#skills" class="mobile-link">skills</a>
+  <a href="#projects" class="mobile-link">projects</a>
+  <a href="#contact" class="mobile-link">contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="orb"></div>
+  <p class="hero-tag">&#x25B6; ce student — future ai specialist</p>
+  <h1 class="hero-name">Mohammad<br><span>Amin</span></h1>
+  <p class="hero-title">$ <span id="typewriter"></span><span class="cursor">|</span></p>
+  <p class="hero-desc">
+    Computer Engineering student with a passion for Artificial Intelligence. I'm studying ML algorithms, prompt engineering, and AI concepts — with the goal of becoming an AI specialist. Always curious, always learning.
+  </p>
+  <div class="hero-btns">
+    <a href="#projects" class="btn btn-primary">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      View Projects
+    </a>
+    <a href="#contact" class="btn btn-outline">Get in Touch</a>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-header reveal">
+    <span class="section-num">01.</span>
+    <h2 class="section-title">Skills</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="skills-grid reveal">
+    <div class="skill-category">
+      <div class="skill-cat-title">Python</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">NumPy</span>
+        <span class="skill-tag">Pandas</span>
+        <span class="skill-tag">Matplotlib</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <div class="skill-cat-title">Machine Learning</div>
+      <div class="skill-tags">
+        <span class="skill-tag">ML Algorithms</span>
+        <span class="skill-tag">Scikit-learn</span>
+        <span class="skill-tag">learning...</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <div class="skill-cat-title">Frontend</div>
+      <div class="skill-tags">
+        <span class="skill-tag">HTML</span>
+        <span class="skill-tag">CSS</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">React (beginner)</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <div class="skill-cat-title">Other</div>
+      <div class="skill-tags">
+        <span class="skill-tag">C</span>
+        <span class="skill-tag">C++</span>
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">Prompt Engineering</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <div class="skill-cat-title">Languages</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Persian (native)</span>
+        <span class="skill-tag">English (B1-B2)</span>
+        <span class="skill-tag">German (soon)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-header reveal">
+    <span class="section-num">02.</span>
+    <h2 class="section-title">Projects</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="filter-row reveal">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="ml">ML / AI</button>
+    <button class="filter-btn" data-filter="python">Python</button>
+    <button class="filter-btn" data-filter="frontend">Frontend</button>
+  </div>
+  <div class="projects-grid" id="projectsGrid">
+
+    <div class="project-card reveal" data-tags="frontend">
+      <div class="project-header">
+        <span class="project-title">Project One</span>
+        <div class="project-links">
+          <a href="https://github.com/MohmmadaminSajjadinia/xo1" class="project-link" target="_blank">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </a>
+          <a href="https://mohmmadaminsajjadinia.github.io/xo1/" class="project-link" target="_blank">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live
+          </a>
+        </div>
+      </div>
+      <p class="project-desc">I recently built a simple and minimalist Tic-Tac-Toe game using HTML, CSS, and JavaScript. As one of my very first web projects, it was a fantastic way to practice core programming logic, event handling, and state management. I focused on keeping the code clean and creating a neat, user-friendly interface. This project was a small but exciting milestone that truly boosted my confidence in frontend development!</p>
+      <div class="project-tech">
+        <span class="tech-tag purple">HTML</span>
+        <span class="tech-tag teal">CSS</span>
+        <span class="tech-tag amber">JavaScript</span>
+      </div>
+    </div>
+
+    <div class="project-card reveal" data-tags="frontend">
+      <div class="project-header">
+        <span class="project-title">Project Two</span>
+        <div class="project-links">
+          <a href="https://github.com/MohmmadaminSajjadinia/project1" class="project-link" target="_blank">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </a>
+          <a href="https://mohmmadaminsajjadinia.github.io/project1/" class="project-link" target="_blank">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live
+          </a>
+        </div>
+      </div>
+      <p class="project-desc">This practical Weather App is my very first experience building a real-world web application from scratch using HTML, CSS, and JavaScript. By integrating a live API, the project allowed me to step out of my comfort zone and learn how to fetch and display dynamic, real-time data. I focused on making the interface clean and responsive, while mastering core concepts like asynchronous programming and error handling. It has been an incredibly rewarding milestone that completely changed how I view frontend development!</p>
+      <div class="project-tech">
+        <span class="tech-tag purple">HTML</span>
+        <span class="tech-tag teal">CSS</span>
+        <span class="tech-tag amber">JavaScript</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header reveal">
+    <span class="section-num">03.</span>
+    <h2 class="section-title">Contact</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="reveal">
+      <p class="contact-text">
+        I'm a Computer Engineering student always looking to learn and grow. If you have an opportunity or just want to connect, feel free to reach out.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:smohmadaminsajjadinia@gmail.com" class="contact-item">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          smohmadaminsajjadinia@gmail.com
+        </a>
+        <a href="https://github.com/MohmmadaminSajjadinia" target="_blank" class="contact-item">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          github.com/MohmmadaminSajjadinia
+        </a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="contact-form" id="contactForm">
+        <input type="text" class="form-input" id="formName" placeholder="Your Name" required>
+        <input type="email" class="form-input" id="formEmail" placeholder="your@email.com" required>
+        <textarea class="form-input" id="formMessage" placeholder="Say hello or tell me about a project..." required></textarea>
+        <button class="btn btn-primary" id="formBtn" style="align-self:flex-start" onclick="submitForm()">Send Message</button>
+        <p id="formStatus" style="font-family:var(--mono);font-size:12px;margin-top:8px;display:none;"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>// designed & built by <span style="color:var(--accent)">Mohmmadamin Sajjadinia</span></p>
+  <p>2025 — open to learn</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
